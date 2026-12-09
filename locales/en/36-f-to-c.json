@@ -1,0 +1,84 @@
+{
+  "page": {
+    "metaTitle": "36°F to Celsius (2.22°C) - Cold Weather Guide",
+    "metaDescription": "36°F = 2.22°C, far below the 35°C hypothermia line. The 36°F / 36°C trap, nearby reference points and conversion steps.",
+    "headerTitle": "36°F to Celsius (2.22°C)",
+    "tagline": "Convert 36 degrees Fahrenheit to Celsius and see why 36°F and 36°C are almost 34 degrees apart — one is a cold day, the other a normal axillary reading.",
+    "resultHeader": "36 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>36 degrees Fahrenheit equals 2.22 degrees Celsius</strong>, calculated as (36 − 32) × 5/9 = 2.22°C. This is a cold-weather temperature, not a body temperature. The similar-looking <strong>36°C</strong> is 96.8°F — close to the measured mean axillary reading of 35.97°C — so the two values are nearly 34°C apart despite sharing the number 36."
+  },
+  "sections": {
+    "trap": {
+      "title": "36°F and 36°C Are Not the Same Temperature",
+      "intro": "The number 36 appears in both scales, but the values describe very different conditions. This is a unit-conversion trap worth checking explicitly.",
+      "table": {
+        "title": "Same Number, Different Scales",
+        "headers": { "reading": "Reading", "celsius": "Celsius", "meaning": "What it describes" },
+        "rows": [
+          { "reading": "36°F", "celsius": "2.22°C", "meaning": "Cold day, near refrigeration temperatures" },
+          { "reading": "36°C", "celsius": "36°C", "meaning": "96.8°F; near the measured mean axillary reading of 35.97°C" },
+          { "reading": "35°C", "celsius": "35°C", "meaning": "95°F; the hypothermia definition line" }
+        ],
+        "note": "36°F is 32.78°C below the hypothermia line of 35°C. It is an environmental reading, not a core body temperature."
+      },
+      "sources": "Sources: StatPearls — Physiology, Fever, mean axillary reading 35.97°C (ncbi.nlm.nih.gov/books/NBK562334); hypothermia below 35.0°C per NHS, Mayo, CDC and StatPearls, dataset row hypothermia-under-35."
+    },
+    "weather": {
+      "title": "What 2.22°C Means Outdoors",
+      "intro": "36°F is just above freezing. Frost can form overnight, and a warm coat is appropriate. It is also close to the upper end of a household refrigerator's range.",
+      "table": {
+        "title": "Nearby Reference Points",
+        "headers": { "fahrenheit": "Fahrenheit", "celsius": "Celsius", "context": "Context" },
+        "rows": [
+          { "fahrenheit": "32°F", "celsius": "0°C", "context": "Freezing point of water" },
+          { "fahrenheit": "36°F", "celsius": "2.22°C", "context": "Cold day, frost possible overnight" },
+          { "fahrenheit": "39°F", "celsius": "3.89°C", "context": "Chilly day" },
+          { "fahrenheit": "40°F", "celsius": "4.4°C", "context": "Cool late-autumn day" }
+        ],
+        "note": "A refrigerator is typically 35–38°F (1.7–3.3°C), so 36°F falls inside that range."
+      }
+    },
+    "reverse": {
+      "title": "Checking the Reverse Conversion",
+      "intro": "Converting back from 2.22°C gives about 36°F, but the exact value is slightly different because the Celsius result was rounded to two decimals.",
+      "formula": "°F = (°C × 9/5) + 32",
+      "steps": [
+        { "step": "Start", "calculation": "2.22°C" },
+        { "step": "Multiply by 9/5", "calculation": "2.22 × 1.8 = 3.996" },
+        { "step": "Add 32", "calculation": "3.996 + 32 ≈ 36.0" },
+        { "step": "Result", "calculation": "≈ 36°F" }
+      ],
+      "note": "The unrounded conversion of 36°F is 2.222…°C; rounding to 2.22 before converting back loses a small fraction of a degree."
+    },
+    "formula": {
+      "title": "How to Convert 36 Fahrenheit to Celsius",
+      "intro": "The Fahrenheit scale sets 32°F at the freezing point of water, so the offset is subtracted before multiplying.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "36°F" },
+        { "step": "Subtract 32", "calculation": "36 − 32 = 4" },
+        { "step": "Multiply by 5/9", "calculation": "4 × 5/9 ≈ 2.22" },
+        { "step": "Result", "calculation": "36°F = 2.22°C" }
+      ],
+      "note": "Rounded to one decimal this is 2.2°C."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 36°F the same as 36°C?",
+      "answer": "No. 36°F equals 2.22°C, while 36°C equals 96.8°F — a difference of almost 34°C. The similar numbers are a coincidence of the two scales. 36°F is a cold-weather reading; 36°C is close to a normal axillary body temperature, with the measured mean reported as 35.97°C by StatPearls."
+    },
+    {
+      "question": "Is 36°F a fever?",
+      "answer": "No. 36°F is 2.22°C, which is more than 32°C below the lowest published fever line of 37.3°C. It is also well below the hypothermia definition line of 35.0°C, so it is not a core body temperature at all. This is a cold-weather or refrigeration reading, not a medical temperature."
+    },
+    {
+      "question": "Can 36°F cause hypothermia?",
+      "answer": "Hypothermia is defined by a core body temperature below 35.0°C (95°F), not by the outdoor temperature. 36°F (2.22°C) is cold enough that prolonged unprotected exposure can lower core temperature, so dress for the conditions and limit time outside. If a measured core temperature is 35°C or lower, seek medical help."
+    },
+    {
+      "question": "How do I convert 36°F back from Celsius?",
+      "answer": "Multiply the Celsius value by 9/5 and add 32. Using the rounded 2.22°C gives 2.22 × 1.8 + 32 ≈ 36°F. The unrounded result of the original conversion is 2.222…°C, so rounding to two decimals before converting back loses a small fraction of a degree."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "page": {
+    "metaTitle": "39°F to Celsius (3.89°C) - Cold Weather, Not Fever",
+    "metaDescription": "39°F = 3.89°C, far below every fever line. Cold-weather context, the freezing point and fridge range, with sources.",
+    "headerTitle": "39°F to Celsius (3.89°C)",
+    "tagline": "Convert 39 degrees Fahrenheit to Celsius and see why 3.89°C is a cold-weather reading, not a body temperature — with the freezing point and refrigerator range for context.",
+    "resultHeader": "39 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>39 degrees Fahrenheit equals 3.89 degrees Celsius</strong>, calculated as (39 − 32) × 5/9 = 3.89°C. This is a cold-weather or refrigeration temperature, not a body temperature. It sits <strong>7°F above the freezing point of water (32°F / 0°C)</strong> and within the range of a household refrigerator. It is more than 34°C below the lowest published fever line of 37.8°C, so there is no ambiguity about a fever reading here."
+  },
+  "sections": {
+    "notFever": {
+      "title": "Why 39°F Is Not a Fever Temperature",
+      "intro": "The number 39 appears in both scales, but 39°F and 39°C describe very different temperatures. This is a unit-conversion trap, not a medical question.",
+      "table": {
+        "title": "39°F Against Published Fever Lines",
+        "headers": { "source": "Source", "line": "Published line", "gap": "Distance from 3.89°C" },
+        "rows": [
+          { "source": "Mayo Clinic (oral)", "line": "37.8°C / 100°F", "gap": "33.91°C below" },
+          { "source": "NHS / CDC", "line": "38.0°C / 100.4°F", "gap": "34.11°C below" },
+          { "source": "StatPearls low-grade", "line": "37.3°C / 99.1°F", "gap": "33.41°C below" }
+        ],
+        "note": "A temperature of 39°C (102.2°F), not 39°F, would be a fever. The two readings differ by 35.11°C."
+      },
+      "sources": "Sources: NHS — Fever in adults; StatPearls — Physiology, Fever (ncbi.nlm.nih.gov/books/NBK562334); Mayo Clinic oral threshold as recorded in docs/数据来源核查-2026-08-27.md (403, manual transcription)."
+    },
+    "weather": {
+      "title": "What 3.89°C Means Outdoors",
+      "intro": "39°F is a chilly late-autumn or early-spring temperature, seven degrees above freezing. Frost can form overnight even when the daytime reading stays above 32°F.",
+      "table": {
+        "title": "Nearby Weather Reference Points",
+        "headers": { "fahrenheit": "Fahrenheit", "celsius": "Celsius", "context": "Context" },
+        "rows": [
+          { "fahrenheit": "32°F", "celsius": "0°C", "context": "Freezing point of water" },
+          { "fahrenheit": "35°F", "celsius": "1.7°C", "context": "Frost possible" },
+          { "fahrenheit": "39°F", "celsius": "3.89°C", "context": "Chilly day, light jacket" },
+          { "fahrenheit": "40°F", "celsius": "4.4°C", "context": "Cool late-autumn day" },
+          { "fahrenheit": "50°F", "celsius": "10°C", "context": "Mild day" }
+        ],
+        "note": "A household refrigerator is typically around 35–38°F (1.7–3.3°C), so 39°F is just above the upper end of that range."
+      }
+    },
+    "cold": {
+      "title": "Cold Exposure, Not Hypothermia",
+      "intro": "Hypothermia is defined in the health guidance as a core body temperature below 35.0°C (95°F). A 39°F reading is an environmental temperature, not a core body measurement. If a person's measured core temperature is 35°C or lower, that is a separate emergency regardless of the weather."
+    },
+    "formula": {
+      "title": "How to Convert 39 Fahrenheit to Celsius",
+      "intro": "The conversion is fixed and uses 32°F as the offset because that is the freezing point of water.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "39°F" },
+        { "step": "Subtract 32", "calculation": "39 − 32 = 7" },
+        { "step": "Multiply by 5/9", "calculation": "7 × 5/9 ≈ 3.89" },
+        { "step": "Result", "calculation": "39°F = 3.89°C" }
+      ],
+      "note": "Rounded to one decimal, 39°F is 3.9°C. The unrounded 3.89°C is used above to keep the comparisons precise."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 39°F a fever?",
+      "answer": "No. 39°F equals 3.89°C, which is more than 34°C below every published fever line: Mayo Clinic's oral 37.8°C, the NHS/CDC 38.0°C line and StatPearls' low-grade band starting at 37.3°C. The confusion comes from the number 39 also appearing in Celsius: 39°C (102.2°F) would be a fever, but 39°F is a cold-weather reading."
+    },
+    {
+      "question": "Is 39°F above freezing?",
+      "answer": "Yes. Water freezes at 32°F (0°C), so 39°F is seven degrees above freezing. It is a chilly temperature typical of late autumn or early spring. Frost can still form overnight when the ground cools below the air temperature, and thin ice on puddles may melt during the day."
+    },
+    {
+      "question": "Can 39°F cause hypothermia?",
+      "answer": "Hypothermia is defined by a core body temperature below 35.0°C (95°F), not by the outdoor temperature. 39°F (3.89°C) is cold enough that prolonged unprotected exposure can lower body temperature, so dress for the conditions and limit time outdoors. If a person's measured core temperature reaches 35°C or lower, seek medical help."
+    },
+    {
+      "question": "Why is 39°F close to a refrigerator temperature?",
+      "answer": "A household refrigerator is typically set between 35°F and 38°F (1.7–3.3°C). At 39°F (3.89°C), the ambient temperature is just above that range, which is why the same number appears in food-storage guidance and cold-weather descriptions. It is a chilly day outdoors but a warm setting inside a fridge; the two contexts should not be confused when reading a thermometer."
+    }
+  ]
+}

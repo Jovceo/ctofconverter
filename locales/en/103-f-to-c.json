@@ -1,0 +1,75 @@
+{
+  "page": {
+    "metaTitle": "103°F to Celsius (39.44°C) - The Adult Care Line",
+    "metaDescription": "103°F = 39.44°C, at Mayo's 39.4°C adult care line and in StatPearls' high band. Age-specific action lines and sources.",
+    "headerTitle": "103°F to Celsius (39.44°C)",
+    "tagline": "Convert 103 degrees Fahrenheit to Celsius and see why 39.44°C lands exactly on Mayo Clinic's adult line for calling a health care provider.",
+    "resultHeader": "103 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>103 degrees Fahrenheit equals 39.44 degrees Celsius</strong>, calculated as (103 − 32) × 5/9 = 39.44°C. That is essentially the same as <strong>Mayo Clinic's adult care line of 39.4°C (103°F)</strong>, at or above which it advises calling a health care provider. StatPearls places 39.44°C in its high-grade band of 39.1–41.0°C. The exact decimal matters here: the rounded 39.4°C is the published line, while 39.44°C is the unrounded conversion of 103°F."
+  },
+  "sections": {
+    "careLine": {
+      "title": "103°F Lands on the Adult Care Line",
+      "intro": "Mayo Clinic publishes 39.4°C (103°F) as the temperature at or above which adults should call a health care provider. 103°F converts to 39.44°C, so it meets that line by 0.04°C.",
+      "table": {
+        "title": "Published Lines Near 39.44°C",
+        "headers": { "source": "Source", "line": "Published line or band", "meaning": "What it means" },
+        "rows": [
+          { "source": "Mayo Clinic", "line": "39.4°C / 103°F or higher", "meaning": "Adult: call a health care provider" },
+          { "source": "StatPearls", "line": "39.1–41.0°C (high-grade band)", "meaning": "Clinical description, not an action threshold" },
+          { "source": "NHS", "line": "No adult temperature cut-off", "meaning": "Advice is based on how the person feels" }
+        ],
+        "note": "Mayo's page could not be re-fetched by script (403), so its 39.4°C figure is retained as a manual transcription and labelled as a US-style triage line. NHS publishes no equivalent adult number."
+      },
+      "sources": "Sources: Mayo Clinic — Fever symptoms and when to see a doctor (mayoclinic.org); StatPearls — Physiology, Fever (ncbi.nlm.nih.gov/books/NBK562334); dataset rows seekcare-adult-39-4 and fever-statpearls-high."
+    },
+    "byAge": {
+      "title": "The Same 103°F Is Handled Differently by Age",
+      "intro": "Age changes which line applies. For a baby under three months the immediate-care line is much lower; for older children the threshold depends on the authority.",
+      "table": {
+        "title": "Action Lines by Age",
+        "headers": { "group": "Group", "line": "Threshold", "action": "What to do" },
+        "rows": [
+          { "group": "Infant under 3 months", "line": "38.0°C / 100.4°F or higher", "action": "Seek medical care immediately" },
+          { "group": "Child 3–6 months", "line": "39.0°C NHS / 40.0°C AAP / 38.9°C Mayo rectal", "action": "Same-day clinical contact; the authorities differ" },
+          { "group": "Adult", "line": "39.4°C / 103°F", "action": "Mayo: call a health care provider" }
+        ],
+        "note": "The 3–6 month figures are not averaged: each is published by a different authority and kept with its source in the dataset."
+      }
+    },
+    "signs": {
+      "title": "Emergency Signs Outrank the Number",
+      "intro": "NHS and Mayo list signs that require emergency action without waiting for a temperature change: difficulty breathing, chest pain, confusion, a stiff neck, a non-blanching rash, or a first seizure. Act on these signs even if the reading is below 103°F."
+    },
+    "formula": {
+      "title": "How to Convert 103 Fahrenheit to Celsius",
+      "intro": "The conversion is fixed; the clinical action depends on which published line applies.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "103°F" },
+        { "step": "Subtract 32", "calculation": "103 − 32 = 71" },
+        { "step": "Multiply by 5/9", "calculation": "71 × 5/9 ≈ 39.44" },
+        { "step": "Result", "calculation": "103°F = 39.44°C" }
+      ],
+      "note": "Mayo publishes the line rounded to 39.4°C. The unrounded 39.44°C from 103°F is just above it, not below."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 103°F a high fever?",
+      "answer": "103°F equals 39.44°C. StatPearls places that in its high-grade band of 39.1–41.0°C, which is a clinical description rather than an action threshold. For an adult, the practical significance is that 39.44°C meets Mayo Clinic's 39.4°C line for calling a health care provider. NHS publishes no adult temperature cut-off and instead advises judging how the person looks and feels."
+    },
+    {
+      "question": "What should I do if my body temperature is 103°F?",
+      "answer": "For an adult, 39.44°C is at Mayo Clinic's line for calling a health care provider, so contact one rather than waiting for the number to fall. Rest and fluids help while you arrange that. Seek emergency care immediately for difficulty breathing, chest pain, confusion, a stiff neck or a rash that does not fade under pressure, regardless of the reading."
+    },
+    {
+      "question": "Is 103°F dangerous for an adult?",
+      "answer": "103°F (39.44°C) is uncomfortable and meets Mayo's adult care line, but it is below the 40.0°C (104°F) red-flag temperature that Merck lists for immediate assessment and below StatPearls' 41.0°C hyperthermia line. The trend, duration and accompanying symptoms matter more than the single number."
+    },
+    {
+      "question": "Why do sources disagree about the 3–6 month fever line?",
+      "answer": "They publish different numbers: NHS uses 39.0°C (102.2°F), AAP uses 40.0°C (104°F), and Mayo uses 38.9°C (102°F) rectally for that age band. These are not versions of one threshold, so this page keeps each with its source rather than averaging them. For an infant under three months, all authorities use 38.0°C (100.4°F)."
+    }
+  ]
+}

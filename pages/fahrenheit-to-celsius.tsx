@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useCallback } from 'react';
 import Head from 'next/head';
+import Link from 'next/link';
 import { GetStaticProps } from 'next';
 import Footer from '../components/Footer';
 import Navigation from '../components/Navigation';
@@ -122,6 +123,60 @@ const FtoCConversionTable: React.FC<{ t: (key: string) => string }> = ({ t }) =>
         </section>
     );
 };
+
+/**
+ * 常用 F→C 详情页入口（2026-12-09）
+ *
+ * 这 10 个页面此前只靠 sitemap 被发现，站内没有任何入链（190 的入链数为 0，
+ * 其余 7 个只互相链）。本页被 Navigation + Footer 全站链接，且 11-06 有 Googlebot
+ * 抓取记录，是它们目前唯一现实的抓取通路。数值统一走 formatTemperature，
+ * 避免和详情页出现第二个算法。
+ */
+const POPULAR_F_TO_C = [36, 39, 93, 100, 102, 103, 105, 110, 190, 375];
+
+const POPULAR_F_TO_C_SCENE: Record<number, string> = {
+    36: 'Cold weather',
+    39: 'Cold weather',
+    93: 'Warm indoor temperature',
+    100: 'Body temperature',
+    102: 'Fever band',
+    103: 'Fever band',
+    105: 'High fever band',
+    110: 'High fever band',
+    190: 'Low oven / proofing',
+    375: 'Baking',
+};
+
+const PopularFtoCConversions: React.FC = () => (
+    <section className="conversion-table">
+        <h2>Popular °F to °C Conversions</h2>
+        <div className="table-wrapper comparison-table">
+            <table className="temperature-table">
+                <caption>Detailed pages for the Fahrenheit values people look up most often.</caption>
+                <thead>
+                    <tr>
+                        <th>Fahrenheit</th>
+                        <th>Celsius</th>
+                        <th>Typical use</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {POPULAR_F_TO_C.map((fahrenheit) => (
+                        <tr key={fahrenheit}>
+                            <td>
+                                <strong>
+                                    <Link href={`/${fahrenheit}-f-to-c`}>{fahrenheit}°F</Link>
+                                </strong>
+                            </td>
+                            <td>{formatTemperature(fahrenheitToCelsius(fahrenheit))}°C</td>
+                            <td>{POPULAR_F_TO_C_SCENE[fahrenheit]}</td>
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
+    </section>
+);
 
 /**
  * 转换步骤说明组件
@@ -321,6 +376,7 @@ export default function FahrenheitToCelsiusPage({ canonicalUrl, lastUpdated }: F
 
                     <ConversionStepsGuide t={t} demoFahrenheit={68} />
                     <FtoCConversionTable t={t} />
+                    {isIndexableLocale(locale) && <PopularFtoCConversions />}
 
                     <section className="formula-section">
                         <h2>{t('practical.title')}</h2>

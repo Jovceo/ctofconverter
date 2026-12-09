@@ -1,0 +1,75 @@
+{
+  "page": {
+    "metaTitle": "102°F to Celsius (38.89°C) - Fever Band Guide",
+    "metaDescription": "102°F = 38.89°C, in StatPearls' moderate 38.1–39.0°C band. Care lines by age and fever duration, each with its source.",
+    "headerTitle": "102°F to Celsius (38.89°C)",
+    "tagline": "Convert 102 degrees Fahrenheit to Celsius and see how 38.89°C maps to published fever bands, the infant immediate-care line, and adult care guidance.",
+    "resultHeader": "102 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>102 degrees Fahrenheit equals 38.89 degrees Celsius</strong>, calculated as (102 − 32) × 5/9 = 38.89°C. That value falls in StatPearls' <strong>moderate-grade band of 38.1–39.0°C</strong>, a clinical description rather than an action threshold. For an infant under three months, the NHS/CDC line of 38.0°C (100.4°F) has already been crossed and immediate care applies. For adults, Mayo Clinic uses 39.4°C (103°F) as the call-a-provider line, which 38.89°C has not reached."
+  },
+  "sections": {
+    "bands": {
+      "title": "Where 38.89°C Sits in Published Fever Bands",
+      "intro": "StatPearls publishes clinical bands; NHS and Mayo publish advice lines. They answer different questions, so both are shown with their sources rather than merged.",
+      "table": {
+        "title": "Published Bands and Lines Near 38.89°C",
+        "headers": { "source": "Source", "range": "Published band or line", "kind": "What it is" },
+        "rows": [
+          { "source": "StatPearls", "range": "38.1–39.0°C (100.6–102.2°F)", "kind": "Moderate-grade clinical band" },
+          { "source": "NHS / CDC", "range": "38.0°C (100.4°F) or higher", "kind": "Public-health advice line for adults" },
+          { "source": "Mayo Clinic", "range": "39.4°C (103°F) or higher", "kind": "Adult line for calling a health care provider" }
+        ],
+        "note": "38.89°C is inside the StatPearls moderate band, above the NHS/CDC advice line, and 0.51°C below Mayo's adult care line. Being in a clinical band is not the same as meeting an action threshold."
+      },
+      "sources": "Sources: StatPearls — Physiology, Fever (ncbi.nlm.nih.gov/books/NBK562334); NHS — Fever in adults (nhs.uk/symptoms/fever-in-adults); Mayo Clinic — Fever symptoms and when to see a doctor (mayoclinic.org)."
+    },
+    "infant": {
+      "title": "The Infant Line Is Lower Than the Adult Line",
+      "intro": "For a baby under three months, 38.0°C (100.4°F) or higher means seek care immediately. 102°F is well above that line.",
+      "table": {
+        "title": "Action Lines by Age",
+        "headers": { "group": "Group", "line": "Threshold", "action": "What to do" },
+        "rows": [
+          { "group": "Infant under 3 months", "line": "38.0°C / 100.4°F or higher", "action": "Seek medical care immediately" },
+          { "group": "Infant 3–6 months", "line": "39.0°C / 102.2°F", "action": "NHS: contact a clinician the same day" },
+          { "group": "Adult", "line": "39.4°C / 103°F", "action": "Mayo: call a health care provider at or above this line" }
+        ],
+        "note": "Source: NHS — Fever in children; Mayo Clinic — Fever. The 3–6 month line differs by authority: NHS 39.0°C, AAP 40.0°C, Mayo 38.9°C rectal. The dataset keeps each with its source."
+      }
+    },
+    "duration": {
+      "title": "Duration Can Trigger Care Independently of the Number",
+      "intro": "Mayo Clinic advises seeking care when a fever lasts more than three days in adults, or five days in children under NHS guidance. A temperature near 38.9°C that persists can matter more than the peak reading."
+    },
+    "formula": {
+      "title": "How to Convert 102 Fahrenheit to Celsius",
+      "intro": "The arithmetic is exact; the clinical interpretation depends on which published line you are using.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "102°F" },
+        { "step": "Subtract 32", "calculation": "102 − 32 = 70" },
+        { "step": "Multiply by 5/9", "calculation": "70 × 5/9 ≈ 38.89" },
+        { "step": "Result", "calculation": "102°F = 38.89°C" }
+      ],
+      "note": "Rounded to one decimal this is 38.9°C; the unrounded 38.89°C is used above so the band boundaries stay precise."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 102°F a high fever?",
+      "answer": "102°F equals 38.89°C, which StatPearls places in its moderate-grade band of 38.1–39.0°C rather than its high-grade band of 39.1–41.0°C. These are clinical descriptions, not action thresholds. For advice, the relevant lines are the NHS/CDC 38.0°C line and Mayo Clinic's adult 39.4°C line for calling a provider; 38.89°C is between them."
+    },
+    {
+      "question": "What should I do if my body temperature is 102°F?",
+      "answer": "For an adult, 38.89°C is below Mayo's 39.4°C call-a-provider line, so rest and fluids are usually reasonable while watching the trend. Seek care sooner for severe symptoms such as difficulty breathing, chest pain or confusion, or if the fever lasts more than three days. For an infant under three months, 38.0°C or higher means seek care immediately."
+    },
+    {
+      "question": "Why do different sites call 102°F a different grade of fever?",
+      "answer": "Because they use different scales. StatPearls describes bands: 38.1–39.0°C is moderate-grade and 39.1–41.0°C is high-grade. NHS publishes a single 38.0°C advice line for adults, and Mayo uses 39.4°C for calling a provider. 102°F is 38.89°C, so it is moderate in the band system but above the NHS line and below Mayo's."
+    },
+    {
+      "question": "Is 102°F dangerous for a baby?",
+      "answer": "For a baby under three months, any temperature of 38.0°C (100.4°F) or higher requires immediate medical care, and 102°F (38.89°C) is above that line. For babies aged 3–6 months, NHS uses 39.0°C (102.2°F) for same-day contact with a clinician. Use the baby's age to choose the line rather than the fever grade."
+    }
+  ]
+}

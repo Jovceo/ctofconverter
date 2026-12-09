@@ -1,0 +1,71 @@
+{
+  "page": {
+    "metaTitle": "110°F to Celsius (43.33°C) - Medical Emergency",
+    "metaDescription": "110°F = 43.33°C, above both published 41.0°C and 41.5°C hyperthermia lines. Emergency steps and sources.",
+    "headerTitle": "110°F to Celsius (43.33°C)",
+    "tagline": "Convert 110 degrees Fahrenheit to Celsius and see how 43.33°C compares with the published 41.0°C and 41.5°C hyperthermia lines.",
+    "resultHeader": "110 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>110 degrees Fahrenheit equals 43.33 degrees Celsius</strong>, calculated as (110 − 32) × 5/9 = 43.33°C. This is above both published hyperthermia figures: <strong>StatPearls uses greater than 41.0°C (105.8°F)</strong> and <strong>Cleveland Clinic uses greater than 41.5°C (106.7°F)</strong> for hyperpyrexia. The sources disagree by 0.5°C and both are kept with their source. At 43.33°C, either line has been crossed — this is a medical emergency."
+  },
+  "sections": {
+    "lines": {
+      "title": "Two Published Hyperthermia Lines",
+      "intro": "StatPearls and Cleveland Clinic publish different cut-offs. Neither is averaged into a single number here.",
+      "table": {
+        "title": "Published Hyperthermia and Red-Flag Lines",
+        "headers": { "source": "Source", "line": "Published line", "meaning": "What it means" },
+        "rows": [
+          { "source": "Merck Manual", "line": "Above 40.0°C (104°F)", "meaning": "Red flag requiring immediate assessment" },
+          { "source": "StatPearls", "line": "Above 41.0°C (105.8°F)", "meaning": "Hyperthermia / hyperpyrexia band" },
+          { "source": "Cleveland Clinic", "line": "Above 41.5°C (106.7°F)", "meaning": "Hyperpyrexia definition" }
+        ],
+        "note": "43.33°C is above all three lines. The difference between the two hyperthermia figures is 0.5°C; sources publish both, so this page reports both rather than choosing one."
+      },
+      "sources": "Sources: Merck Manual, Professional Version — Fever; StatPearls — Physiology, Fever (ncbi.nlm.nih.gov/books/NBK562334); Cleveland Clinic as recorded in the dataset note for fever-statpearls-hyperthermia."
+    },
+    "emergency": {
+      "title": "Emergency Response",
+      "intro": "Call emergency services immediately. While waiting for help:",
+      "steps": [
+        "Move the person to a cool environment and remove excess clothing.",
+        "Apply cool, not cold, compresses to the forehead, neck and armpits.",
+        "Do not use ice baths or alcohol rubs — these can trigger shivering and raise core temperature.",
+        "Monitor breathing and consciousness; be ready to report the reading and when it was taken."
+      ]
+    },
+    "signs": {
+      "title": "Signs That Require Emergency Action Without a Temperature",
+      "intro": "NHS and Mayo list emergency signs that apply regardless of the number: difficulty breathing, chest pain, confusion, stiff neck, a non-blanching rash, or a first seizure. Do not wait for a thermometer reading before acting on them."
+    },
+    "formula": {
+      "title": "How to Convert 110 Fahrenheit to Celsius",
+      "intro": "The arithmetic is exact; the emergency classification uses published lines.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "110°F" },
+        { "step": "Subtract 32", "calculation": "110 − 32 = 78" },
+        { "step": "Multiply by 5/9", "calculation": "78 × 5/9 ≈ 43.33" },
+        { "step": "Result", "calculation": "110°F = 43.33°C" }
+      ],
+      "note": "43.33°C is 2.33°C above StatPearls' 41.0°C line and 1.83°C above Cleveland Clinic's 41.5°C line."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 110°F a fever or a medical emergency?",
+      "answer": "110°F equals 43.33°C. That is above the StatPearls hyperthermia line of 41°C (105.8°F) and above Cleveland Clinic's hyperpyrexia line of 41.5°C (106.7°F). The sources disagree by 0.5°C, but 43.33°C is past both. Treat this as a medical emergency and call emergency services immediately rather than trying to classify the reading."
+    },
+    {
+      "question": "What should I do if someone has a temperature of 110°F?",
+      "answer": "Call emergency services immediately. While waiting, move the person to a cool area, remove excess clothing and apply cool compresses to the forehead, neck and armpits. Do not use ice baths or alcohol rubs, which can cause shivering and raise core temperature. Monitor breathing and consciousness and report the reading and when it was taken."
+    },
+    {
+      "question": "At what temperature does hyperthermia begin?",
+      "answer": "Sources publish two figures. StatPearls defines hyperthermia as greater than 41°C (105.8°F), while Cleveland Clinic defines hyperpyrexia as above 41.5°C (106.7°F). The dataset records both with their sources rather than averaging them. Merck separately lists above 40°C (104°F) as a red flag requiring immediate assessment."
+    },
+    {
+      "question": "Can 110°F cause permanent damage?",
+      "answer": "Temperatures in this range are life-threatening and require immediate medical intervention. This page does not publish a single temperature at which permanent damage begins because the sources do not agree on one. Act on the published hyperthermia and red-flag lines and on the person's symptoms instead of waiting for a theoretical injury threshold."
+    }
+  ]
+}

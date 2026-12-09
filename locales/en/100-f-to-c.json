@@ -1,0 +1,76 @@
+{
+  "page": {
+    "metaTitle": "100°F to Celsius (37.78°C) - Two Fever Lines",
+    "metaDescription": "100°F = 37.78°C, between Mayo's oral 37.8°C and the NHS/CDC 38.0°C line. Per-source fever lines and infant guidance.",
+    "headerTitle": "100°F to Celsius (37.78°C)",
+    "tagline": "Convert 100 degrees Fahrenheit to Celsius, then see why 37.78°C sits between two published fever lines and what to do instead of relying on one number.",
+    "resultHeader": "100 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>100 degrees Fahrenheit equals 37.78 degrees Celsius</strong>, calculated as (100 − 32) × 5/9 = 37.78°C. That value sits between two published lines: <strong>Mayo Clinic's oral reading of 37.8°C</strong> and the <strong>NHS/CDC public-health line of 38.0°C</strong>. StatPearls separately publishes a low-grade band of 37.3–38.0°C. A single 100°F reading therefore cannot be classified as fever or normal on its own — the measurement site, the person's age, and the trend matter."
+  },
+  "sections": {
+    "twoLines": {
+      "title": "Why 37.78°C Is Not a Simple Yes-or-No",
+      "intro": "Three authoritative sources publish different cut-offs. This page keeps each one with its own source rather than averaging them into a single number.",
+      "table": {
+        "title": "Published Fever Lines Near 37.78°C",
+        "headers": { "source": "Source", "line": "Published line", "applies": "What it describes" },
+        "rows": [
+          { "source": "Mayo Clinic (oral)", "line": "37.8°C / 100°F or higher", "applies": "Oral temperature threshold" },
+          { "source": "NHS and CDC", "line": "38.0°C / 100.4°F or higher", "applies": "Public-health advice line for adults" },
+          { "source": "StatPearls", "line": "37.3–38.0°C (low-grade band)", "applies": "Clinical description, not an action threshold" }
+        ],
+        "note": "37.78°C is 0.02°C below Mayo's oral line and 0.22°C below the NHS/CDC line. It falls inside the StatPearls low-grade band. These numbers answer different questions, so none of them is averaged here."
+      },
+      "sources": "Sources: NHS — Fever in adults (nhs.uk/symptoms/fever-in-adults); StatPearls — Physiology, Fever (ncbi.nlm.nih.gov/books/NBK562334); Mayo Clinic — First aid: fever (mayoclinic.org). Mayo's page could not be re-fetched by script (403), so its 37.8°C figure is retained as a manual transcription and labelled as a non-NHS threshold."
+    },
+    "age": {
+      "title": "The Same 100°F Means Different Things by Age",
+      "intro": "Age changes the action threshold more than the decimal place does. For an infant under three months, the NHS line is the one to follow.",
+      "table": {
+        "title": "Action Lines by Age",
+        "headers": { "group": "Group", "line": "Threshold", "action": "What to do" },
+        "rows": [
+          { "group": "Infant under 3 months", "line": "38.0°C / 100.4°F or higher", "action": "Seek medical care immediately; do not wait for the temperature to fall" },
+          { "group": "Older baby or child", "line": "Watch the trend and other symptoms", "action": "Monitor; contact a clinician if it persists or the child worsens" },
+          { "group": "Adult", "line": "No single cut-off settles a 37.78°C reading", "action": "Recheck with a calibrated device; act on symptoms and trend" }
+        ],
+        "note": "Source: NHS — Fever in children (nhs.uk/symptoms/fever-in-children). AAP, Mayo and CDC publish the same 38.0°C / 100.4°F line for infants under three months; only the contact route differs."
+      }
+    },
+    "careLine": {
+      "title": "How Far Below the Adult Care Line Is 37.78°C?",
+      "intro": "Mayo Clinic's adult advice line is 103°F (39.4°C) — call a health care provider at or above that temperature. 100°F (37.78°C) is 3.4°C below that line, which is why a single 100°F reading alone does not trigger the same action.",
+      "note": "Source: Mayo Clinic — Fever (symptoms and when to see a doctor); dataset row seekcare-adult-39-4. Duration matters independently: Mayo advises seeking care if a fever lasts more than three days (dataset row seekcare-adult-duration)."
+    },
+    "formula": {
+      "title": "How to Convert 100 Fahrenheit to Celsius",
+      "intro": "The Fahrenheit-to-Celsius conversion is fixed; the interpretation is not.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "100°F" },
+        { "step": "Subtract 32", "calculation": "100 − 32 = 68" },
+        { "step": "Multiply by 5/9", "calculation": "68 × 5/9 ≈ 37.78" },
+        { "step": "Result", "calculation": "100°F = 37.78°C" }
+      ],
+      "note": "Rounded to one decimal place this is 37.8°C — the same value as Mayo's oral threshold, but the rounding is a display choice, not a clinical judgement."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 100°F a fever?",
+      "answer": "A single 100°F (37.78°C) reading cannot be classified from the number alone. It is below the NHS/CDC advice line of 38.0°C but essentially at Mayo Clinic's oral line of 37.8°C, and inside StatPearls' low-grade band of 37.3–38.0°C. These sources describe different things; none is averaged here. Check the measurement site, recheck with a calibrated thermometer, and watch symptoms and trend."
+    },
+    {
+      "question": "Why do some sources say 100°F is a fever and others say 100.4°F?",
+      "answer": "They use different definitions. Mayo Clinic's oral threshold is 37.8°C (100°F), while NHS and CDC publish 38.0°C (100.4°F) as the public-health advice line. StatPearls describes 37.3–38.0°C as a low-grade clinical band rather than an action threshold. 100°F equals 37.78°C, so it sits between the first two lines by a few hundredths of a degree."
+    },
+    {
+      "question": "What should I do if my baby has a temperature of 100°F?",
+      "answer": "For an infant under three months, NHS, AAP, Mayo and CDC all use 38.0°C (100.4°F) or higher as the line for seeking care immediately. A 100°F (37.78°C) reading is below that line, but monitor the baby and contact a clinician if the temperature rises or the baby is feeding poorly, unusually sleepy or hard to wake."
+    },
+    {
+      "question": "Is 100°F close to the temperature where an adult should call a doctor?",
+      "answer": "No. Mayo Clinic's adult advice line is 103°F (39.4°C), at or above which it recommends calling a health care provider. 100°F (37.78°C) is 3.4°C below that line. Mayo also advises seeking care when a fever lasts more than three days, so duration can matter even when the number stays near 100°F."
+    }
+  ]
+}

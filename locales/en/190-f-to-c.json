@@ -1,0 +1,75 @@
+{
+  "page": {
+    "metaTitle": "190°F to Celsius (87.78°C) - Cooking Guide",
+    "metaDescription": "190°F = 87.78°C, below boiling and above pasteurisation. Yogurt, proofing, slow roasting and USDA meat safety lines.",
+    "headerTitle": "190°F to Celsius (87.78°C)",
+    "tagline": "Convert 190 degrees Fahrenheit to Celsius and see where 87.78°C sits among yogurt cultures, bread proofing, slow roasting and USDA safe internal temperatures.",
+    "resultHeader": "190 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>190 degrees Fahrenheit equals 87.78 degrees Celsius</strong>, calculated as (190 − 32) × 5/9 = 87.78°C. That is below water's boiling point (100°C) and above typical pasteurisation temperatures (around 72°C), which makes it useful for yogurt culture, bread proofing and slow roasting. It is well above the <strong>USDA safe minimum of 145°F (62.8°C)</strong> for whole cuts of beef, pork, veal and lamb — but a holding temperature is not a substitute for checking the internal temperature of the food."
+  },
+  "sections": {
+    "uses": {
+      "title": "What 87.78°C Is Used For",
+      "intro": "At this temperature food cooks slowly and moisture is retained. Common uses include yogurt culture, bread proofing and slow roasting tougher cuts.",
+      "table": {
+        "title": "Cooking Uses Around 190°F",
+        "headers": { "use": "Use", "range": "Typical range", "note": "Why 190°F fits" },
+        "rows": [
+          { "use": "Yogurt culture", "range": "About 180–190°F", "note": "Warm enough for cultures to develop without killing them" },
+          { "use": "Bread proofing", "range": "Warm, low heat", "note": "Speeds yeast activity without baking the dough" },
+          { "use": "Slow roasting", "range": "Long cook at low heat", "note": "Breaks down collagen in tougher cuts over hours" },
+          { "use": "Holding cooked food", "range": "Above 140°F", "note": "Keeps food warm; check time as well as temperature" }
+        ],
+        "note": "Many domestic ovens cannot hold temperatures this low accurately. Use an oven thermometer to verify the actual setting."
+      }
+    },
+    "safety": {
+      "title": "Holding Temperature Is Not a Safety Temperature",
+      "intro": "USDA FSIS publishes safe minimum internal temperatures by product. 190°F is higher than these numbers, but the safe temperature must be measured at the centre of the food, not inferred from the oven setting.",
+      "table": {
+        "title": "USDA FSIS Safe Minimum Internal Temperatures",
+        "headers": { "product": "Product", "fahrenheit": "Minimum °F", "celsius": "Minimum °C" },
+        "rows": [
+          { "product": "Beef, pork, veal, lamb — steaks, chops, roasts", "fahrenheit": "145°F", "celsius": "62.8°C" },
+          { "product": "Ground meats", "fahrenheit": "160°F", "celsius": "71.1°C" },
+          { "product": "Poultry", "fahrenheit": "165°F", "celsius": "73.9°C" }
+        ],
+        "note": "Whole cuts of beef, pork, veal and lamb need a 3-minute rest after reaching 145°F. Source: USDA FSIS Safe Minimum Internal Temperature Chart; dataset file safe-internal-temperatures.json."
+      }
+    },
+    "context": {
+      "title": "Physical Context for 87.78°C",
+      "intro": "87.78°C is 12.22°C below water's boiling point at sea level and above the range typically described as pasteurisation. It is far hotter than any recorded ambient air temperature, so weather comparisons are not meaningful at this value."
+    },
+    "formula": {
+      "title": "How to Convert 190 Fahrenheit to Celsius",
+      "intro": "The freezer-to-boiling reference points make this conversion easy to sanity-check: 190°F should be below 212°F / 100°C.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "190°F" },
+        { "step": "Subtract 32", "calculation": "190 − 32 = 158" },
+        { "step": "Multiply by 5/9", "calculation": "158 × 5/9 ≈ 87.78" },
+        { "step": "Result", "calculation": "190°F = 87.78°C" }
+      ],
+      "note": "Rounded to one decimal this is 87.8°C, which is how many oven and thermometer displays show it."
+    }
+  },
+  "faq": [
+    {
+      "question": "What is 190°F in Celsius?",
+      "answer": "190°F equals 87.78°C, or about 87.8°C rounded to one decimal. The calculation is (190 − 32) × 5/9 = 87.78. This is below water's boiling point of 100°C and above typical pasteurisation temperatures around 72°C, which makes the range useful for slow cooking and fermentation."
+    },
+    {
+      "question": "Is 190°F safe for cooking pork?",
+      "answer": "USDA FSIS lists 145°F (62.8°C) as the safe minimum internal temperature for whole cuts of pork, with a 3-minute rest; ground pork needs 160°F (71.1°C). An oven at 190°F can reach those internal temperatures, but the temperature must be measured at the centre of the meat. Holding the oven at 190°F alone does not confirm doneness."
+    },
+    {
+      "question": "Can I make yogurt at 190°F?",
+      "answer": "Yes, 190°F (87.78°C) is within the warm range used for yogurt culture. The temperature is warm enough for the cultures to develop without the extreme heat that would destroy them. Keep the temperature steady for several hours and follow the specific culture's instructions, since strains differ in their ideal range."
+    },
+    {
+      "question": "Why does my oven not hold 190°F accurately?",
+      "answer": "Many domestic ovens are designed for temperatures above roughly 250°F and cycle their heating elements in ways that make very low settings unreliable. At 190°F (87.78°C), an oven thermometer is the practical way to check the actual temperature. A slow cooker or a low-temperature sous vide bath holds this range more consistently."
+    }
+  ]
+}

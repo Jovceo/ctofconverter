@@ -80,6 +80,16 @@ const migratedCustomHtmlRedirects = Object.entries(migratedRoutes.htmlRedirects 
     expandLocalizedRedirect({ source: `/${slug}.html`, destination })
   );
 
+// 2026-12-09: 8 个华氏转摄氏旧页位于两段路径 /fahrenheit-to-celsius/<v>-f-to-c.html。
+// migratedHtmlRedirects 的 `/:path(...).html` 只匹配一段，无法命中这些 URL；
+// 用显式规则，否则旧静态页会继续 200。
+const legacyFtoCHtmlRedirects = ['36', '39', '100', '102', '103', '105', '110', '190'].flatMap((v) =>
+  expandLocalizedRedirect({
+    source: `/fahrenheit-to-celsius/${v}-f-to-c.html`,
+    destination: `/${v}-f-to-c`,
+  })
+);
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // 基础配置
@@ -95,6 +105,10 @@ const nextConfig = {
 
   // Silence Turbopack/Webpack conflict error by acknowledging Turbopack usage
   turbopack: {},
+
+  // Next 16 appends an "agent rules" block to AGENTS.md on every `next dev` run.
+  // The project's AGENTS.md is hand-curated, so keep it out of that loop.
+  agentRules: false,
 
   // 图片优化
   images: {
@@ -134,6 +148,7 @@ const nextConfig = {
       ...migratedHtmlRedirects,
       ...migratedIndexHtmlRedirects,
       ...migratedCustomHtmlRedirects,
+      ...legacyFtoCHtmlRedirects,
       // Do not add a generic `/en/:path* -> /:path*` redirect here.
       // Keep default-locale deduplication in request-level proxy logic, otherwise
       // Next's default-locale routing turns bare English URLs into self-redirect loops.

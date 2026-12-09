@@ -1,0 +1,71 @@
+{
+  "page": {
+    "metaTitle": "105°F to Celsius (40.56°C) - Past the 40°C Red Flag",
+    "metaDescription": "105°F = 40.56°C, past Merck's 40°C red flag and below StatPearls' 41°C hyperthermia line. Emergency signs and sources.",
+    "headerTitle": "105°F to Celsius (40.56°C)",
+    "tagline": "Convert 105 degrees Fahrenheit to Celsius and see how 40.56°C relates to the published 40°C red-flag line and the 41°C hyperthermia line.",
+    "resultHeader": "105 Degrees Fahrenheit to Celsius Conversion",
+    "customIntro": "<strong>105 degrees Fahrenheit equals 40.56 degrees Celsius</strong>, calculated as (105 − 32) × 5/9 = 40.56°C. This is past the <strong>Merck red-flag line of 40.0°C (104°F)</strong>, which calls for immediate assessment, but still below the <strong>StatPearls hyperthermia line of 41.0°C (105.8°F)</strong>. The two numbers describe different things: Merck's is a triage flag, StatPearls' is a clinical band."
+  },
+  "sections": {
+    "thresholds": {
+      "title": "Two Published Lines Around 40.56°C",
+      "intro": "105°F falls between a red-flag temperature and a hyperthermia definition. Neither line is an average of the other.",
+      "table": {
+        "title": "Published Lines and Bands Near 40.56°C",
+        "headers": { "source": "Source", "line": "Published line", "meaning": "What it means" },
+        "rows": [
+          { "source": "Merck Manual", "line": "Above 40.0°C (104°F) or below 35.0°C", "meaning": "Red flag requiring immediate assessment" },
+          { "source": "StatPearls", "line": "39.1–41.0°C high-grade band", "meaning": "Clinical description" },
+          { "source": "StatPearls", "line": "Above 41.0°C (105.8°F)", "meaning": "Hyperthermia band; emergency" }
+        ],
+        "note": "40.56°C is 0.56°C above Merck's red-flag line and 0.44°C below StatPearls' hyperthermia line. Cleveland Clinic defines hyperpyrexia above 41.5°C (106.7°F); that is a third published figure, not a compromise between the first two."
+      },
+      "sources": "Sources: Merck Manual, Professional Version — Fever (merckmanuals.com); StatPearls — Physiology, Fever (ncbi.nlm.nih.gov/books/NBK562334). Dataset rows danger-merck-red-flags, fever-statpearls-high and fever-statpearls-hyperthermia."
+    },
+    "response": {
+      "title": "What the Red Flag Means in Practice",
+      "intro": "Merck lists a temperature above 40°C as requiring immediate assessment. That is a call to seek help now, not to wait for the reading to reach 41°C.",
+      "steps": [
+        "Seek urgent medical assessment; call emergency services if the person is confused, hard to wake or has difficulty breathing.",
+        "Move the person to a cool environment and remove excess clothing.",
+        "Use cool, not cold, compresses on the forehead, neck and armpits while waiting for help.",
+        "Do not use ice baths or alcohol rubs, which can cause shivering and raise core temperature."
+      ]
+    },
+    "signs": {
+      "title": "Signs That Do Not Wait for a Number",
+      "intro": "NHS and Mayo list emergency signs that apply regardless of the reading: difficulty breathing, chest pain, confusion, stiff neck, a non-blanching rash, or a first seizure. Act on the sign rather than the thermometer."
+    },
+    "formula": {
+      "title": "How to Convert 105 Fahrenheit to Celsius",
+      "intro": "The conversion is exact; the clinical decision uses published lines.",
+      "formula": "°C = (°F − 32) × 5/9",
+      "steps": [
+        { "step": "Start", "calculation": "105°F" },
+        { "step": "Subtract 32", "calculation": "105 − 32 = 73" },
+        { "step": "Multiply by 5/9", "calculation": "73 × 5/9 ≈ 40.56" },
+        { "step": "Result", "calculation": "105°F = 40.56°C" }
+      ],
+      "note": "Rounded to one decimal this is 40.6°C. Published lines are quoted at the precision their sources use."
+    }
+  },
+  "faq": [
+    {
+      "question": "Is 105°F a dangerous fever?",
+      "answer": "105°F equals 40.56°C, which is past Merck Manual's red-flag line of 40°C (104°F) for immediate assessment. It is still below StatPearls' hyperthermia definition of above 41°C (105.8°F). Both are published lines answering different questions, so this page keeps them separate rather than averaging them. Seek urgent assessment at this temperature."
+    },
+    {
+      "question": "What should I do if my child has a 105°F fever?",
+      "answer": "Seek urgent medical care. 40.56°C is past the 40°C red-flag line. While waiting for help, move the child to a cool room, remove excess clothing and use cool compresses. Do not use ice baths or alcohol rubs, as shivering can raise core temperature. Call emergency services if the child is confused or struggling to breathe."
+    },
+    {
+      "question": "Is 105°F the same as hyperthermia?",
+      "answer": "Not by StatPearls' definition. StatPearls places hyperthermia above 41°C (105.8°F), while 105°F is 40.56°C. Cleveland Clinic publishes a separate hyperpyrexia line above 41.5°C (106.7°F). 105°F is in StatPearls' high-grade band of 39.1–41.0°C and past Merck's 40°C red flag, which is reason enough to seek immediate assessment."
+    },
+    {
+      "question": "Can 105°F cause brain damage?",
+      "answer": "Very high core temperatures are dangerous and need immediate treatment, but this page does not publish a single temperature at which brain damage begins because the sources do not agree on one. Merck uses 40°C as a red flag and StatPearls uses 41°C for hyperthermia. Act on those lines and on symptoms rather than waiting for a theoretical injury threshold."
+    }
+  ]
+}
