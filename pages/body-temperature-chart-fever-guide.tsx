@@ -405,6 +405,40 @@ export default function BodyTemperatureGuide({ lastUpdatedIso }: BodyTemperature
                 </section>
 
                 <section>
+                    <h2 id="high-fever-title">{t('highFever.title')}</h2>
+                    <p dangerouslySetInnerHTML={{ __html: t('highFever.intro') }} />
+                    <ul>
+                        {(t('highFever.points') as string[] || []).map((item: string, i: number) => (
+                            <li key={i} dangerouslySetInnerHTML={{ __html: item }} />
+                        ))}
+                    </ul>
+                    <p style={{ marginTop: '1rem', padding: '1rem', background: '#f9f9f9', borderRadius: '6px', fontSize: '0.95rem', color: '#555' }} dangerouslySetInnerHTML={{ __html: t('highFever.note') }} />
+
+                    <h3>{t('highFever.tableTitle')}</h3>
+                    <div className="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>{t('highFever.tableHeaders.group')}</th>
+                                    <th>{t('highFever.tableHeaders.threshold')}</th>
+                                    <th>{t('highFever.tableHeaders.action')}</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {(t('highFever.tableRows') as any[] || []).map((row: any, i: number) => (
+                                    <tr key={i}>
+                                        <td>{row.group}</td>
+                                        <td>{row.threshold}</td>
+                                        <td>{row.action}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style={{ marginTop: '1rem', padding: '1rem', background: '#f9f9f9', borderRadius: '6px', fontSize: '0.95rem', color: '#555' }} dangerouslySetInnerHTML={{ __html: t('highFever.tableNote') }} />
+                </section>
+
+                <section>
                     <h2 id="guides-title">{t('guides.title')}</h2>
                     <div className={styles.guideCards}>
                         <div className={styles.card}>

@@ -128,10 +128,13 @@
             "threshold": "<strong>Fever threshold:</strong> &ge;38.0°C (100.4°F) - usually manageable at home unless severe.",
             "tips": [
                 "Rest and hydration usually sufficient",
-                "Seek care if fever >39.4°C (103°F) or lasts >3 days",
+                "Seek care if fever >39.4°C (103°F) or lasts more than 3 days (Mayo Clinic)",
                 "Watch for concerning symptoms"
             ]
-        }
+        },
+        "guideLinkBefore": "Need the full picture, including ",
+        "guideLinkText": "how long a fever should last by age",
+        "guideLinkAfter": "? The body temperature and fever guide gathers the thresholds, the reference chart and the NHS care lines in one place."
     },
     "measurement": {
         "title": "Temperature Measurement Methods",

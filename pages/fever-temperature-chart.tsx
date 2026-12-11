@@ -439,6 +439,10 @@ export default function FeverTemperatureChart({ lastUpdatedIso }: FeverTemperatu
                         </div>
                     </section>
 
+                    <p style={{ margin: '1.5rem 0' }}>
+                        {t('ageGroups.guideLinkBefore')}<Link href={getLocalizedLink('/body-temperature-chart-fever-guide', locale)}>{t('ageGroups.guideLinkText')}</Link>{t('ageGroups.guideLinkAfter')}
+                    </p>
+
                     <section className="measurement-section section-no-print">
                         <h2>{t('measurement.title')}</h2>
                         <p>{t('measurement.description')}</p>

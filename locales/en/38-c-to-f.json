@@ -21,7 +21,7 @@
         "intro": "38°C (100.4°F) is the internationally recognized fever threshold. This temperature indicates your body is fighting infection and requires appropriate monitoring.",
         "feverHighlight": "⚠️ FEVER THRESHOLD<br>38°C = 100.4°F requires attention",
         "adultStatus": "Fever<br>Monitor symptoms",
-        "babyStatus": "URGENT<br>Contact doctor immediately",
+        "babyStatus": "Urgent under 3 months<br>Call 111 at 38°C",
         "underArmStatus": "High Fever<br>Core temp ~38.5°C",
         "ranges": {
             "adult": "Adults",
@@ -117,21 +117,21 @@
             ]
         },
         "infant": {
-            "title": "👶 Infants (3-6 months) - URGENT",
+            "title": "👶 Infants (3-6 months) - Below the 39°C Urgent Line",
             "points": [
-                "Contact pediatrician same day",
-                "May need urine/blood tests",
-                "Monitor for other symptoms",
-                "Do not wait more than 24 hours"
+                "NHS: call 111 at 39.0°C (102.2°F) or higher at this age, not at 38.0°C",
+                "Mayo Clinic uses 102°F (38.9°C) rectally - the same line stated in Fahrenheit",
+                "Home care: plenty of fluids, check on them regularly including during the night",
+                "Call 111 sooner if they are not feeding normally, are not themselves, or you are worried"
             ]
         },
         "children": {
             "title": "🧒 Children (6+ months)",
             "points": [
-                "Monitor for 24-48 hours if child appears well",
+                "Monitor at home if the child appears well",
                 "Ensure adequate hydration",
                 "Watch for warning signs",
-                "Contact doctor if persists >48 hours"
+                "Contact a doctor if the fever lasts 5 days or more (NHS)"
             ]
         },
         "adults": {
@@ -139,7 +139,7 @@
             "points": [
                 "Usually manageable at home",
                 "Rest, hydrate, monitor",
-                "Seek care if persists >3 days",
+                "See a doctor if the fever lasts more than 3 days (Mayo Clinic)",
                 "Watch for worsening symptoms"
             ]
         }
@@ -202,11 +202,11 @@
         },
         "q2": {
             "question": "Is 38°C dangerous for adults?",
-            "answer": "For most healthy adults, 38°C (100.4°F) is NOT dangerous. It's actually your immune system working effectively. Seek medical care if: Fever exceeds 39.4°C (103°F); Persists >3 days; Accompanied by severe headache, stiff neck, shortness of breath, chest pain, or confusion; You have compromised immunity or chronic conditions."
+            "answer": "For most healthy adults, 38°C (100.4°F) is NOT dangerous. It's actually your immune system working effectively. Seek medical care if: Fever exceeds 39.4°C (103°F); Lasts more than 3 days (Mayo Clinic); Accompanied by severe headache, stiff neck, shortness of breath, chest pain, or confusion; You have compromised immunity or chronic conditions."
         },
         "q3": {
             "question": "What does 38°C mean for a baby?",
-            "answer": "38°C (100.4°F) in babies requires age-based response: Newborns 0-3 months: EMERGENCY - seek immediate care; Infants 3-6 months: URGENT - contact pediatrician same day; Babies 6+ months: Monitor closely, contact doctor if persists >24 hours. Always use rectal thermometers for accuracy in infants."
+            "answer": "38°C (100.4°F) in babies needs an age-based response: under 3 months, call 111 immediately even if they seem well (NHS); 3-6 months, 38.0°C is below the NHS 111 line of 39.0°C (102.2°F), so monitor closely and call 111 at 39.0°C (Mayo Clinic states the same line as 102°F / 38.9°C rectally); 6+ months, contact a doctor if the fever lasts 5 days or more (NHS)."
         },
         "q4": {
             "question": "Is 38°C under the arm different from oral?",
@@ -214,7 +214,7 @@
         },
         "q5": {
             "question": "When should I worry about a 38°C fever?",
-            "answer": "38°C (100.4°F) itself is usually not worrisome, but watch for: Infants <3 months: Any 38°C+ is emergency; Children: Fever >48 hours or lethargy; Adults: Fever >3 days or severe symptoms; Anyone: Stiff neck, severe headache, breathing difficulty, chest pain, confusion, or rash. How the person looks/acts matters more than the number."
+            "answer": "38°C (100.4°F) itself is usually not worrisome, but watch for: Infants <3 months: Any 38°C+ is emergency; Children: Fever lasting 5 days or more (NHS), or lethargy; Adults: Fever lasting more than 3 days (Mayo Clinic), or severe symptoms; Anyone: Stiff neck, severe headache, breathing difficulty, chest pain, confusion, or rash. How the person looks/acts matters more than the number."
         },
         "q6": {
             "question": "When should I take fever-reducing medication?",

@@ -191,6 +191,10 @@ export default function TemperatureChartPage({ lastUpdatedIso, temperatureData, 
                             <li><strong>{t.section2_water_boils}</strong>: 100°C / 212°F</li>
                         </ul>
 
+                        <p>
+                            {t.section2_fever_link_1}<Link href={getLocalizedLink('/body-temperature-chart-fever-guide', locale)}>{t.section2_fever_link_2}</Link>{t.section2_fever_link_3}
+                        </p>
+
                         <h2>{t.section3_h2}</h2>
                         <p>{t.section3_p}</p>
                         <ul className="info-list">

@@ -1,8 +1,8 @@
 {
     "meta": {
-        "title": "Body Temperature & Fever Guide: Celsius to Fahrenheit Chart",
-        "description": "Complete fever and body temperature guide with Celsius to Fahrenheit conversion charts. Learn normal ranges, fever thresholds, and when to seek medical help.",
-        "ogTitle": "Body Temperature & Fever Guide: Adults & Children",
+        "title": "Fever Temperature by Age: °C to °F Chart & Duration",
+        "description": "38.0°C (100.4°F) or higher is a fever. Body temperature chart by age, how long a fever lasts, and NHS care lines.",
+        "ogTitle": "Fever Temperature by Age: °C to °F Chart & Duration",
         "ogDescription": "Comprehensive fever temperature charts and health guidelines for all ages."
     },
     "nav": {
@@ -10,11 +10,11 @@
         "page": "Body Temperature Guide"
     },
     "intro": {
-        "title": "Body Temperature & Fever Guide: Adults & Children",
+        "title": "Body Temperature & Fever by Age: °C to °F Chart",
         "tagline": "Your complete Celsius to Fahrenheit reference with fever thresholds, charts, and medical guidance.",
         "featuredSnippet": {
-            "title": "What Is a Normal Body Temperature?",
-            "content": "Normal body temperature for adults typically ranges from {normalRange}. A temperature of {feverThreshold} or higher is generally considered a {fever}."
+            "title": "What Temperature Is a Fever? Normal Range and Fever Threshold",
+            "content": "A temperature of {feverThreshold} or higher is generally considered a {fever} in adults. Normal body temperature for adults typically ranges from {normalRange}."
         }
     },
     "keyInfo": {
@@ -27,7 +27,7 @@
             "value": "38.0°C (100.4°F)"
         },
         "danger": {
-            "label": "🚨 High Fever",
+            "label": "🚨 Fever 39.0°C and above",
             "value": "39.0°C (102.2°F)+"
         }
     },
@@ -95,14 +95,14 @@
             "child": {
                 "hypo": "Warm them up. If they are lethargic or shivering persistently, consult a doctor.",
                 "normal": "Healthy range. No action needed unless other symptoms are present.",
-                "lowGrade": "Rest and fluids. Consult a doctor if the fever lasts more than 24 hours.",
+                "lowGrade": "Rest and fluids. Consult a doctor if the fever lasts 5 days or more (NHS).",
                 "high": "Seek medical advice. Use fever-reducing medicine if recommended by your pediatrician."
             },
             "adult": {
                 "hypo": "Warm up. If core temp stays below 35°C (95°F), seek emergency care.",
                 "normal": "Healthy temperature. Factors like activity or time of day can influence this.",
                 "lowGrade": "Monitor symptoms. Rest and hydration are usually sufficient.",
-                "fever": "Consider fever reducers. Consult a doctor if fever persists for more than 3 days.",
+                "fever": "Consider fever reducers. Consult a doctor if fever persists for more than 3 days (Mayo Clinic).",
                 "high": "Urgent: Possible hyperpyrexia. Seek immediate medical attention."
             }
         }
@@ -178,6 +178,50 @@
             }
         }
     },
+    "highFever": {
+        "title": "High Fever: 40.0–41.0°C (104.0–105.8°F) and Above",
+        "intro": "In the reference chart above, 40.0–41.0°C (104.0–105.8°F) is graded as <strong>High Fever</strong> and anything above 41.0°C (105.8°F) as <strong>Dangerous Hyperpyrexia</strong>. Both rows carry the same advice for adults and children: emergency care. The paragraphs below gather what the chart, the assessment tool and the FAQs already say about this range, so you do not have to piece it together from four places.",
+        "points": [
+            "<strong>40.0–41.0°C (104.0–105.8°F) — High Fever.</strong> The chart marks this row as emergency care for adults and for children. A fever in this band that does not respond to medication is one of the situations the FAQ lists as a reason to seek care immediately.",
+            "<strong>Above 41.0°C (105.8°F) — Dangerous Hyperpyrexia.</strong> The chart marks this row as a medical emergency. This is the highest band in the chart and the only one whose label uses the word dangerous.",
+            "<strong>What NHS publishes, for comparison.</strong> NHS describes a high temperature in adults as 38C or above, and advises asking for an urgent GP appointment or calling 111 when a high temperature is not getting better, or is getting worse, despite home treatment. NHS does not publish the four-tier 38/39/40/41 grading used in the chart above."
+        ],
+        "note": "The High Fever and Dangerous Hyperpyrexia labels are this page's editorial grouping of the reference chart rows. They are not a scale published by NHS, CDC or WHO. Thresholds in this section always match the rows in the chart above — if one changes, the other must change with it.",
+        "tableTitle": "Fever thresholds and how long it should last, by age",
+        "tableHeaders": {
+            "group": "Age group",
+            "threshold": "Temperature or duration",
+            "action": "What NHS advises"
+        },
+        "tableRows": [
+            {
+                "group": "Baby under 3 months",
+                "threshold": "38.0°C (100.4°F) or higher",
+                "action": "Call 111 immediately, even if your baby seems well"
+            },
+            {
+                "group": "Baby 3–6 months",
+                "threshold": "39.0°C (102.2°F) or higher",
+                "action": "Call 111 immediately"
+            },
+            {
+                "group": "Child (any age)",
+                "threshold": "High temperature lasting 5 days or more",
+                "action": "Call 111"
+            },
+            {
+                "group": "Child (any age)",
+                "threshold": "Usually returns to normal in 1–4 days",
+                "action": "Home care: fluids, rest, check during the night"
+            },
+            {
+                "group": "Adult",
+                "threshold": "No fixed number of days",
+                "action": "Urgent GP appointment or 111 if it is not getting better, or is getting worse, despite home treatment"
+            }
+        ],
+        "tableNote": "All five rows come from NHS guidance: fever in children (1–4 days, 5 days or more, and the two infant thresholds) and fever in adults (no fixed day count). NHS pages do not give a day count for adults, so this table does not invent one."
+    },
     "guides": {
         "title": "Fever Guides by Age Group",
         "adult": {
@@ -215,8 +259,12 @@
                 "a": "This is a borderline temperature, sometimes called a \"low-grade\" rise. Monitor symptoms and watch for changes. It's not typically considered a true fever but may indicate the beginning of an illness."
             },
             {
+                "q": "How long does a fever last?",
+                "a": "NHS guidance states that a child's temperature usually returns to normal within 1 to 4 days, and advises calling 111 if a child's high temperature has lasted 5 days or more. For adults, NHS does not set a fixed number of days: it advises seeking urgent help if a high temperature is not getting better, or is getting worse, despite home treatment."
+            },
+            {
                 "q": "When should I see a doctor for fever?",
-                "a": "<strong>Adults:</strong> fever lasting more than 3 days, temperature over 39.4°C (103°F), or accompanied by severe headache, rash, shortness of breath, or stiff neck.<br /><strong>Children:</strong> any fever in infants under 3 months, high fever that doesn't respond to medication, or fever with lethargy, irritability, or unusual rash."
+                "a": "<strong>Adults:</strong> a high temperature that does not improve, or gets worse, despite home treatment; temperature over 39.4°C (103°F); or fever accompanied by severe headache, rash, shortness of breath, or stiff neck.<br /><strong>Children:</strong> any fever in infants under 3 months, a high temperature that has lasted 5 days or more, high fever that doesn't respond to medication, or fever with lethargy, irritability, or unusual rash."
             }
         ]
     },
