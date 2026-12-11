@@ -21,6 +21,12 @@ interface BodyTemperatureGuideProps {
 export default function BodyTemperatureGuide({ lastUpdatedIso }: BodyTemperatureGuideProps) {
     const { t, locale } = useTranslation('body-temperature-chart-fever-guide');
 
+    // highFever 块目前只有 en 有。非英语 locale 的 t() 找不到 key 时返回 key 原串（utils/i18n.ts:353），
+    // 不是数组 → 直接 .map 会在 prerender 阶段抛 TypeError。缺数据时整节不渲染，非英语页保持原内容。
+    const highFeverPoints = t('highFever.points');
+    const highFeverRows = t('highFever.tableRows');
+    const hasHighFever = Array.isArray(highFeverPoints) && Array.isArray(highFeverRows);
+
     // Quick Converter State
     const [tempInput, setTempInput] = useState<string>('');
     const [unitFrom, setUnitFrom] = useState<'c' | 'f'>('c');
@@ -404,11 +410,12 @@ export default function BodyTemperatureGuide({ lastUpdatedIso }: BodyTemperature
                     </div>
                 </section>
 
+                {hasHighFever && (
                 <section>
                     <h2 id="high-fever-title">{t('highFever.title')}</h2>
                     <p dangerouslySetInnerHTML={{ __html: t('highFever.intro') }} />
                     <ul>
-                        {(t('highFever.points') as string[] || []).map((item: string, i: number) => (
+                        {(highFeverPoints as string[]).map((item: string, i: number) => (
                             <li key={i} dangerouslySetInnerHTML={{ __html: item }} />
                         ))}
                     </ul>
@@ -425,7 +432,7 @@ export default function BodyTemperatureGuide({ lastUpdatedIso }: BodyTemperature
                                 </tr>
                             </thead>
                             <tbody>
-                                {(t('highFever.tableRows') as any[] || []).map((row: any, i: number) => (
+                                {(highFeverRows as any[]).map((row: any, i: number) => (
                                     <tr key={i}>
                                         <td>{row.group}</td>
                                         <td>{row.threshold}</td>
@@ -437,6 +444,7 @@ export default function BodyTemperatureGuide({ lastUpdatedIso }: BodyTemperature
                     </div>
                     <p style={{ marginTop: '1rem', padding: '1rem', background: '#f9f9f9', borderRadius: '6px', fontSize: '0.95rem', color: '#555' }} dangerouslySetInnerHTML={{ __html: t('highFever.tableNote') }} />
                 </section>
+                )}
 
                 <section>
                     <h2 id="guides-title">{t('guides.title')}</h2>
